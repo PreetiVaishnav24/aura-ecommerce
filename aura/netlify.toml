@@ -1,9 +1,9 @@
 [build]
-  base    = "frontend"
+  base = "frontend"
   command = "ng build --configuration production"
   publish = "frontend/dist/aura-ecommerce/browser"
 
 [[redirects]]
-  from   = "/*"
-  to     = "/index.html"
+  from = "/*"
+  to = "/index.html"
   status = 200
